@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TripPulse.Api/TripPulse.Api.csproj" />
+    <Project Path="src/TripPulse.Domain/TripPulse.Domain.csproj" />
+    <Project Path="src/TripPulse.Infrastructure/TripPulse.Infrastructure.csproj" />
+  </Folder>
+</Solution>
